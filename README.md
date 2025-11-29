@@ -116,19 +116,19 @@ This frontend integrates with the following backend services:
 
 ### MedAgentBench
 Training and benchmarking platform for medical AI agents.
-- **Repository**: [https://github.com/KhushiKhanna142/-MedAgentBench.git](https://github.com/KhushiKhanna142/-MedAgentBench.git)
 - **Purpose**: Model training, fine-tuning, and evaluation
 
 ### Simulation Agent API
 Medical simulation and testing API for agent validation.
-- **Repository**: [https://github.com/anushkamali-2005/simulation-agent-api](https://github.com/anushkamali-2005/simulation-agent-api)
 - **Purpose**: Agent simulation and testing workflows
 
 ### MedAgentGym
 Interactive gym environment for medical agent development.
-- **Repository**: [https://github.com/KBM2795/medAgentGym](https://github.com/KBM2795/medAgentGym)
 - **Purpose**: Agent training environments and scenarios
 
+- **Repository**:[(https://github.com/KhushiKhanna142/MedMind-Agent)](https://github.com/KhushiKhanna142/MedMind-Agent)
+
+  
 ## 📚 Documentation
 
 - [API Documentation](./API_DOCUMENTATION.md) - Complete API reference
